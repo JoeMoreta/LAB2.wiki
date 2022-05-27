@@ -1,3 +1,4 @@
+# INFORME LABORATORIO 2
 ## 1. OBJETIVOS
 ### 1.1. Objetivo General:
 
