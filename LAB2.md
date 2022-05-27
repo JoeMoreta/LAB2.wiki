@@ -40,8 +40,7 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
 ## 5. VIDEO
 ## 6. CONCLUSIONES
-- Explicar como funciona el método de la corriente de malla mediante la utilización de la LVK.
-- Comprobar los valores de las corrientes obtenidas teóricamente en los métodos de análisis con datos experimentales.
-- LVK sirve como una herramienta la cual en este proceso a facilitado 
+- LVK sirve como apoyo para conocer la función del método de la corriente de malla
+- La comprobación de valores en las tablas planteadas ayuda a conocer de una manera mas concreta como funciona un circuito.
 ## 7. BIBLIOGRAFÍA
 - https://www.canva.com/design/DAFB3HNBrmk/Fg7PPJevKexsi5B6_ci0bw/edit?layoutQuery=mapa+conceptual
