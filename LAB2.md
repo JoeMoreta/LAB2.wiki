@@ -20,7 +20,8 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 
 ## 3.2. Realizamos la simulación del circuito
 
-![image](https://user-images.githubusercontent.com/105681693/170634470-418aa1b4-7266-4471-8161-fd1291419041.png)
+![image](https://user-images.githubusercontent.com/105681693/170634565-b4d76f89-d142-4f42-a8d3-e742707f65d5.png)
+
 
 
 
