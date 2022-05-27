@@ -32,8 +32,15 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 #### Malla 3: 
 ![image](https://user-images.githubusercontent.com/105681693/170635987-b5df972d-114e-4574-b030-37fcc4efee8e.png)
 
+### 3.4 Procedemos al cálculo de cada una de las mallas de forma analítica:
+![image](https://user-images.githubusercontent.com/105696051/170636583-5a2e40b2-c628-4951-ab73-67f99a657edf.png)
+
+
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
 ## 5. VIDEO
 ## 6. CONCLUSIONES
+- Explicar como funciona el método de la corriente de malla mediante la utilización de la LVK.
+- Comprobar los valores de las corrientes obtenidas teóricamente en los métodos de análisis con datos experimentales.
+- LVK sirve como una herramienta la cual facilita 
 ## 7. BIBLIOGRAFÍA
 - https://www.canva.com/design/DAFB3HNBrmk/Fg7PPJevKexsi5B6_ci0bw/edit?layoutQuery=mapa+conceptual
