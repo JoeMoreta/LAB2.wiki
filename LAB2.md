@@ -7,6 +7,9 @@
 - Comprobar los valores de las corrientes obtenidas teóricamente en los métodos de análisis con datos experimentales.
 
 ## 2. MARCO TEÓRICO
+
+![image](https://user-images.githubusercontent.com/105681693/170631829-9c8db32f-cc13-41cd-a1dc-2a4f18a1084a.png)
+
 ## 3. EXPLICACIÓN DEL PROCESO
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
 ## 5. VIDEO
