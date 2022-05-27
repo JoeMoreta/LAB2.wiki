@@ -27,3 +27,4 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 ## 5. VIDEO
 ## 6. CONCLUSIONES
 ## 7. BIBLIOGRAFÍA
+- https://www.canva.com/design/DAFB3HNBrmk/Fg7PPJevKexsi5B6_ci0bw/edit?layoutQuery=mapa+conceptual
