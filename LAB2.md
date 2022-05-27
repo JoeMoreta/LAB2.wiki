@@ -23,22 +23,14 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 ![image](https://user-images.githubusercontent.com/105681693/170634565-b4d76f89-d142-4f42-a8d3-e742707f65d5.png)
 
 ### 3.3 Medición de las mallas:
-
 #### Malla 1:
-
 ![image](https://user-images.githubusercontent.com/105681693/170634985-ec591000-5f69-44e6-b0d2-b500b8781f75.png)
 
-#### Malla2:
-
+#### Malla 2:
 ![image](https://user-images.githubusercontent.com/105681693/170635690-57cb5906-7d85-4256-801d-c1fee56eb71e.png)
 
-### Malla3: 
-
+#### Malla 3: 
 ![image](https://user-images.githubusercontent.com/105681693/170635987-b5df972d-114e-4574-b030-37fcc4efee8e.png)
-
-
-
-
 
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
 ## 5. VIDEO
