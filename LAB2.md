@@ -12,10 +12,15 @@
 
 ## 3. EXPLICACIÓN DEL PROCESO
 
-Primero identificamos que el siguiente circuito mixto, por lo cual procedemos a identificar las corrientes que pasan por cada una de las tres mallas que se presentan en la imagen.
+## 3.1. Primero identificamos que el siguiente circuito mixto
+ 
+Con esto entendido, procedemos a identificar las corrientes que pasan por cada una de las tres mallas que se presentan en la imagen.
 
 ![image](https://user-images.githubusercontent.com/105681693/170632098-aff53ae1-3d55-4a91-9c55-afa429396d4f.png)
 
+## 3.2. Realizamos la simulación del circuito
+
+![image](https://user-images.githubusercontent.com/105681693/170633158-f9695551-aa5a-4354-8b18-e17c41128bd8.png)
 
 
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
