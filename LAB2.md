@@ -12,7 +12,7 @@
 
 ## 3. EXPLICACIÓN DEL PROCESO
 
-### 3.1 Primero identificamos que el siguiente circuito mixto
+### 3.1 Primero identificamos que el siguiente circuito es uno mixto:
  
 Con esto entendido, procedemos a identificar las corrientes que pasan por cada una de las tres mallas que se presentan en la imagen.
 
@@ -33,6 +33,8 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 ![image](https://user-images.githubusercontent.com/105681693/170635690-57cb5906-7d85-4256-801d-c1fee56eb71e.png)
 
 ### Malla3: 
+
+![image](https://user-images.githubusercontent.com/105681693/170635987-b5df972d-114e-4574-b030-37fcc4efee8e.png)
 
 
 
