@@ -12,23 +12,23 @@
 
 ## 3. EXPLICACIÓN DEL PROCESO
 
-## 3.1. Primero identificamos que el siguiente circuito mixto
+### 3.1 Primero identificamos que el siguiente circuito mixto
  
 Con esto entendido, procedemos a identificar las corrientes que pasan por cada una de las tres mallas que se presentan en la imagen.
 
 ![image](https://user-images.githubusercontent.com/105681693/170632098-aff53ae1-3d55-4a91-9c55-afa429396d4f.png)
 
-## 3.2. Realizamos la simulación del circuito
+### 3.2 Realizamos la simulación del circuito
 
 ![image](https://user-images.githubusercontent.com/105681693/170634565-b4d76f89-d142-4f42-a8d3-e742707f65d5.png)
 
-## 3.3. Medición de las mallas:
+### 3.3 Medición de las mallas:
 
-### Malla 1:
+#### Malla 1:
 
 ![image](https://user-images.githubusercontent.com/105681693/170634985-ec591000-5f69-44e6-b0d2-b500b8781f75.png)
 
-### Malla2:
+#### Malla2:
 
 ![image](https://user-images.githubusercontent.com/105681693/170635690-57cb5906-7d85-4256-801d-c1fee56eb71e.png)
 
