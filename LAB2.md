@@ -55,7 +55,9 @@ Circuito
 ![image](https://user-images.githubusercontent.com/105671364/171090357-9e4910b6-74b6-40d1-a8aa-a538cb9cc0b4.png)
 ![image](https://user-images.githubusercontent.com/105671364/171090374-4f18a365-716c-426b-81fb-e34ac03a9a8c.png)
 
-## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
+## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR}
+![image](https://user-images.githubusercontent.com/105671364/171091507-121599be-82fd-4b5f-940a-47096877cf47.png)
+
 ## 5. VIDEO
 ## 6. CONCLUSIONES
 - LVK sirve como apoyo para conocer la función del método de la corriente de malla
