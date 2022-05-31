@@ -36,6 +36,24 @@ Con esto entendido, procedemos a identificar las corrientes que pasan por cada u
 ![image](https://user-images.githubusercontent.com/105696051/170636583-5a2e40b2-c628-4951-ab73-67f99a657edf.png)
 ![image](https://user-images.githubusercontent.com/105696051/170636763-c731eada-3e72-40ab-a9f1-02ce434734a7.png)
 ![image](https://user-images.githubusercontent.com/105696051/170636899-fce94fcd-b9a4-43dc-82ee-fc1b6fc75245.png)
+#### Resultado Experimentales
+![image](https://user-images.githubusercontent.com/105671364/171089917-eda852aa-2fbc-4e36-bfd8-5e1368f7bc77.png)
+Circuito
+![image](https://user-images.githubusercontent.com/105671364/171089955-5063e7f4-324e-4ea8-9b76-222a54724758.png)
+#### MALLA 1:
+![image](https://user-images.githubusercontent.com/105671364/171090008-41bbb983-17cf-4259-9f21-a10d951c7230.png)
+![image](https://user-images.githubusercontent.com/105671364/171090112-dc5a99ef-21c1-4291-b0a6-7f55d5844175.png)
+
+#### MALLA 2:
+![image](https://user-images.githubusercontent.com/105671364/171090142-8fb3c18b-e4ba-4c60-82de-6b0ca131203f.png)
+![image](https://user-images.githubusercontent.com/105671364/171090157-44d0f0e1-8c48-4eb6-b0bc-fc79dca0abc4.png)
+
+#### MALLA 3 : 
+![image](https://user-images.githubusercontent.com/105671364/171090236-dbd144db-cb85-41b9-9a94-2ac886d7b08b.png)
+
+#### VOLTAJES:
+![image](https://user-images.githubusercontent.com/105671364/171090357-9e4910b6-74b6-40d1-a8aa-a538cb9cc0b4.png)
+![image](https://user-images.githubusercontent.com/105671364/171090374-4f18a365-716c-426b-81fb-e34ac03a9a8c.png)
 
 ## 4. RESPUESTA A INTERROGANTES Y CÁLCULO DEL ERROR
 ## 5. VIDEO
